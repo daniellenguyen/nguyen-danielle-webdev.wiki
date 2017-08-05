@@ -1,1 +1,1 @@
-This is the link to the proof of concept for the API I'm using: [🐔](www.npr.org)
+This is the link to the proof of concept for the API I'm using: [🐔](npr.org)
