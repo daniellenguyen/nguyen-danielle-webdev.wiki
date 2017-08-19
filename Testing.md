@@ -1,4 +1,4 @@
-#User to user:
+# User to user:
 From the search page, click login, and log in as Alice. Click Search from the top navigation bar to return to the search page. Search the zip code 02124, and the animal cat. The first animal to appear on the results page will be named Lady. Click on Lady to go to her details page, and click on the heart on the details page to save Lady. Click on Profile from the top navigation bar. Lady will be in a list of pets at the bottom of the page. Lady's listing here will also contain a button saying Inquire. Click on inquire, and type in a message to send. Log out of Alice's account, and sign into Bob's account. There will be a message from Alice in a list in his profile page asking to adopt Lady. Bob can click Reply on this message and write a message to reply. Click Logout on Bob's account and log in as Alice. Click profile on Alice and there will be a message reply in her messages list. 
 
 # User searches domain object:
